@@ -18,12 +18,12 @@
     <PackageId>Froststrap.LucideAvalonia</PackageId>
     <PackageTags>icons;avalonia;ui;user-interface;aot;dotnet10</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Version>2.1.0</Version>
+    <Version>2.1.1</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
 
   <ItemGroup>
-  	<PackageReference Include="Avalonia" Version="12.2.0" />
+  	<PackageReference Include="Avalonia" Version="12.2.1" />
   </ItemGroup>
 
   <ItemGroup>
